@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Fiza Siddiquee — Portfolio</title>
+<style>
+  :root{
+    --accent:#f0b23a;
+    --bg:#efefef;
+    --card:#ffffff;
+    --muted:#666;
+    --dark:#222;
+    --glass: rgba(255,255,255,0.6);
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0;
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    background: linear-gradient(180deg,#ededed 0%, #dddddd 100%);
+    color:var(--dark);
+    line-height:1.45;
+  }
+  .wrap{max-width:1100px;margin:36px auto;padding:20px;
+        display:grid;grid-template-columns:260px 1fr;gap:24px;align-items:start}
+  .sidebar{background:var(--card);border-radius:12px;padding:28px 18px;
+           box-shadow:0 6px 18px rgba(0,0,0,0.08);position:sticky;top:24px;height:fit-content}
+  .profile-pic{width:120px;height:120px;border-radius:50%;overflow:hidden;
+               border:6px solid white;box-shadow:0 6px 18px rgba(0,0,0,0.08);
+               margin:0 auto 12px;background:#ddd}
+  .profile-pic img{width:100%;height:100%;object-fit:cover;display:block}
+  .name{text-align:center;font-weight:700;font-size:18px;margin:4px 0}
+  .role{text-align:center;color:var(--muted);font-size:13px;margin-bottom:12px}
+  nav.menu{display:flex;flex-direction:column;gap:8px;margin-top:18px;
+           padding-top:12px;border-top:1px dashed #eee}
+  nav.menu a{display:block;padding:10px 12px;border-radius:8px;color:var(--dark);
+             text-decoration:none;font-weight:600;font-size:14px}
+  nav.menu a.active, nav.menu a:hover{background:linear-gradient(90deg,var(--accent),#f2c86b);color:#111}
+  .contact-list{margin-top:14px;font-size:13px;color:var(--muted);display:flex;flex-direction:column;gap:8px}
+  .contact-list a{color:var(--dark);text-decoration:none;font-weight:600}
+  .main{background:var(--card);border-radius:12px;padding:28px 34px;
+        box-shadow:0 6px 18px rgba(0,0,0,0.06)}
+  .hero{display:flex;align-items:flex-start;gap:18px;flex-wrap:wrap}
+  .hero-left{flex:1 1 360px}
+  .greeting{font-size:20px;margin:0 0 6px;font-weight:700}
+  .subtitle{color:var(--muted);margin:0 0 8px;font-size:14px}
+  .tagline{display:inline-block;background:var(--accent);padding:6px 10px;border-radius:999px;
+           font-weight:700;color:#111;font-size:13px}
+  .cta-row{margin-top:16px;display:flex;gap:10px;flex-wrap:wrap}
+  .btn{background:var(--dark);color:white;padding:10px 14px;border-radius:8px;text-decoration:none;
+       font-weight:700;font-size:13px}
+  .btn.secondary{background:transparent;border:2px solid var(--accent);color:var(--dark)}
+  section{margin-top:22px;padding-top:6px}
+  h2{margin:2px 0 12px;font-size:18px}
+  .lead{color:var(--muted);font-size:14px}
+  .two-col{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .skill-list{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+  .skill-pill{background:var(--glass);padding:8px 10px;border-radius:8px;font-weight:600;
+              font-size:13px;color:var(--dark);border:1px solid rgba(0,0,0,0.04)}
+  .project{background:#fbfbfb;padding:12px;border-radius:8px;border-left:4px solid var(--accent);}
+  .meta{color:var(--muted);font-size:13px;margin-top:6px}
+  .stats{display:flex;gap:12px;flex-wrap:wrap;margin-top:10px}
+  .stat{background:#111;color:white;padding:12px 14px;border-radius:10px;font-weight:700;
+        min-width:100px;text-align:center}
+  form .row{display:flex;gap:8px}
+  input,textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #ddd;font-size:14px}
+  textarea{min-height:110px;resize:vertical}
+  footer{margin-top:24px;text-align:center;color:var(--muted);font-size:13px}
+  @media (max-width:900px){
+    .wrap{grid-template-columns:1fr; padding:12px;margin:12px}
+    .sidebar{position:relative;display:flex;flex-direction:row;align-items:center;gap:12px;padding:12px}
+nav.menu{flex-direction:row;overflow:auto;margin-top:0;border-top:none;padding-top:0}
+    nav.menu a{white-space:nowrap;padding:8px 10px;font-size:13px}
+    .profile-pic{width:64px;height:64px;border-width:4px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div style="text-align:center;width:100%">
+      <div class="profile-pic">
+        <!-- Replace src with your profile photo path -->
+        <img src="profile.jpg" alt="photo dalo idhar">
+      </div>
+      <div class="name">Fiza Siddiquee</div>
+      <div class="role">B.F.Tech Student — NIFT Bhubaneswar</div>
+    </div>
+
+    <nav class="menu">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#internship">Internship</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="contact-list">
+      <div>📍 Korba, Chhattisgarh</div>
+      <div>📧 <a href="mailto:fizasiddiquee15@gmail.com">fizasiddiquee15@gmail.com</a></div>
+      <div>📞 <a href="tel:+917879591960">+91 7879591960</a></div>
+      <div>🔗 <a href="https://linkedin.com/in/fiza-siddiquee-a7a24a319" target="_blank">LinkedIn</a></div>
+      <div>📸 <a href="https://instagram.com/fizz.on.flix" target="_blank">Instagram</a></div>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main">
+    <section id="home" class="hero">
+      <div class="hero-left">
+        <p class="greeting">Hi, I’m <strong>Fiza Siddiquee</strong> 👋</p>
+        <p class="subtitle">Fashion Technology Student at NIFT Bhubaneswar</p>
+        <div class="tagline">Passionate about textile science, garment manufacturing & sustainable fashion</div>
+        <div class="cta-row">
+          <a class="btn" href="mailto:fizasiddiquee15@gmail.com">Contact Me</a>
+          <a class="btn secondary" href="#projects">See Projects</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p class="lead">I am a Bachelor of Fashion Technology (BFTech) student specializing in Apparel Production and Fashion Management at NIFT Bhubaneswar. With a strong passion for brand management and sustainable fashion, I aspire to bridge creativity and business strategy to drive impactful growth in the fashion industry.</p>
+      <p class="lead">I am skilled in textile science, garment manufacturing, and fabric analysis, and passionate about sustainable textile production, fabric innovation, and using technology to create impactful fashion solutions.</p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="two-col">
+        <div>
+          <h3>Technical</h3>
+          <div class="skill-list">
+            <div class="skill-pill">Textile Science & Fabric Analysis</div>
+            <div class="skill-pill">Garment Manufacturing Processes</div>
+            <div class="skill-pill">Denim Manufacturing</div>
+            <div class="skill-pill">Marker Planning & Spreading Modes</div>
+            <div class="skill-pill">Microsoft Office</div>
+            <div class="skill-pill">HTML & CSS</div>
+            <div class="skill-pill">Digital Marketing Basics</div>
+          </div>
+        </div>
+        <div>
+          <h3>Soft Skills</h3>
+          <div class="skill-list">
+            <div class="skill-pill">Teamwork & Collaboration</div>
+            <div class="skill-pill">Problem-Solving</div>
+            <div class="skill-pill">Time Management</div>
+            <div class="skill-pill">Adaptability</div>
+            <div class="skill-pill">Research & Analytical Skills</div>
+            <div class="skill-pill">Event Planning</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+<h2>Academic Projects</h2>
+      <div class="project"><strong>Fabric Defects and Remedies</strong><div class="meta">Studied fabric defects, effect on production efficiency & remedies.</div></div>
+      <div class="project"><strong>Applications of Knitted Fabrics</strong><div class="meta">Researched role in sports, healthcare, and automotive industries.</div></div>
+      <div class="project"><strong>Marker Planning & Spreading Modes</strong><div class="meta">Designed layouts to minimize fabric waste.</div></div>
+    </section>
+
+    <section id="internship">
+      <h2>Internship</h2>
+      <div class="project">
+        <strong>Anubha Industries Pvt. Ltd., Surat</strong>
+        <div class="meta">15 Days (11th – 25th June 2025). Explored Rope Dyeing, Weaving, QA, Finishing, Product Development & Marketing.</div>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <div class="project"><strong>NIFT Bhubaneswar</strong><div class="meta">B.F.Tech (2023–2027, Pursuing)</div></div>
+      <div class="project"><strong>DAV Public School, Gevra</strong><div class="meta">Higher Secondary (2021–2023)</div></div>
+      <div class="project"><strong>DAV Public School, Gevra</strong><div class="meta">Secondary (2008–2021)</div></div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <form onsubmit="submitContact(event)">
+        <input name="name" placeholder="Your name" required>
+        <input name="email" placeholder="Your email" required>
+        <textarea name="message" placeholder="Message" required></textarea>
+        <button class="btn" type="submit">Send</button>
+      </form>
+      <div id="msgBox"></div>
+    </section>
+
+    <footer>©️ 2025 Fiza Siddiquee | Portfolio Website</footer>
+  </main>
+</div>
+
+<script>
+  const links=document.querySelectorAll('nav.menu a');
+  links.forEach(a=>a.addEventListener('click',e=>{
+    links.forEach(x=>x.classList.remove('active'));
+    e.currentTarget.classList.add('active');
+  }));
+  function submitContact(e){
+    e.preventDefault();
+    document.getElementById('msgBox').textContent="Thanks, your message is recorded (demo only).";
+    e.target.reset();
+  }
+</script>
+</body>
+</html>
